@@ -39,14 +39,15 @@ Set up an NUnit test project for writing and executing tests.
 
 Ensure the following NuGet packages are installed to leverage their functionalities:
 
-- `Selenium.WebDriver`
-- `WebDriverManager`
-- `Microsoft.Extensions.Configuration`
-- `Microsoft.Extensions.Configuration.Json`
-- `Microsoft.Extensions.Configuration.Binder`
-- `DotNetSeleniumExtras.WaitHelpers`
-- `SpecFlow`
-- `SpecFlow.Tools.MsBuild.Generation`
+- `Selenium.WebDriver` - [Selenium.WebDriver 4.15.0](https://www.nuget.org/packages/Selenium.WebDriver).
+- `WebDriverManager` - [WebDriverManager 2.17.1](https://www.nuget.org/packages/WebDriverManager).
+- `Microsoft.Extensions.Configuration` - [Microsoft.Extensions.Configuration 7.0.0](https://www.nuget.org/packages/Microsoft.Extensions.Configuration).
+- `Microsoft.Extensions.Configuration.Json` - [Microsoft.Extensions.Configuration.Json 7.0.0](https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Json).
+- `Microsoft.Extensions.Configuration.Binder` - [Microsoft.Extensions.Configuration.Binder 7.0.4](https://www.nuget.org/packages/Microsoft.Extensions.Configuration.Binder).
+- `DotNetSeleniumExtras.WaitHelpers` - [DotNetSeleniumExtras.WaitHelpers 3.11.0](https://www.nuget.org/packages/DotNetSeleniumExtras.WaitHelpers).
+- `SpecFlow` - [SpecFlow 3.9.74](https://www.nuget.org/packages/SpecFlow).
+- `SpecFlow.Tools.MsBuild.Generation` - [SpecFlow.Tools.MsBuild.Generation 4.0.31](https://www.nuget.org/packages/SpecFlow.Tools.MsBuild.Generation/4.0.31-beta).
+
 
 These packages provide the necessary tools and extensions for WebDriver management, configuration handling, and SpecFlow integration for BDD approach in NUnit.
 
